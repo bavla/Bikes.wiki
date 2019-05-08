@@ -4,10 +4,10 @@ Welcome to the Bikes wiki!
 # Bike sharing  
 | Bike sharing   | City             | data available  | N of trips  |
 |---------------|---------------------|------------------------|--------------:|  
-| [Capital](https://www.capitalbikeshare.com/trip-history-data) | Washington, D.C. | 2010/10-2016/09 | 14691090 |
+| [Capital](https://www.capitalbikeshare.com/trip-history-data) | Washington, D.C. | 2010/10-2019/04 |  ? 14691090 |
 | [Hubway](https://s3.amazonaws.com/hubway-data/index.html)   | Boston      | 2011/07-2016/06 | 3930659 | 
 | [Divvy](https://www.divvybikes.com/system-data)        | Chicago          | 2013/01-2016/06 | 7867601 |
-| [Citi Bike](https://www.citibikenyc.com/system-data)   | New York         | 2013/07-2016/09 | 33319019 |
+| [Citi Bike](https://www.citibikenyc.com/system-data)   | New York         | 2013/07-2019/04 | ? 33319019 |
 | [BABS](http://www.bayareabikeshare.com/open-data)      | San Francisco    | 2013/08-2016/08 | 983648  | 
 | [Healthy Ride](https://healthyridepgh.com/data/)       | Pittsburgh       | 2015/07-2016/09 | 118422  |
 | [Indego](https://www.rideindego.com/about/data/)       | Philadelphia     | 2015/04-2016/09 | 673703  |
