@@ -13,8 +13,7 @@ Welcome to the Bikes wiki!
 | [Indego](https://www.rideindego.com/about/data/)       | Philadelphia     | 2015/04-2016/09 | 673703  |
 | [NiceRide](https://www.niceridemn.org/data/)           | Minnesota        | 2010/06-2015/12 | 1808452 |
 | [Santander C.](http://cycling.data.tfl.gov.uk/)        | London           | 2015/01-2016/11 | 19212558 |
-| [Uber](https://github.com/fivethirtyeight/uber-tlc-foil-response/tree/master/uber-trip-data) |
-                                                           New York         | 2014/04-2014/09  |
+| [Uber](https://github.com/fivethirtyeight/uber-tlc-foil-response/tree/master/uber-trip-data) | New York         | 2014/04-2014/09  |
 |  |  |  2015/01-2015/06  |  |
 | Green |                                                  New York         | 2013/08.2016/06 | 45299607 |
 | Yellow                                                 | New York         | 2009/01-2016/06 | 1249159178 |
