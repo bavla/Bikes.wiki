@@ -6,7 +6,7 @@ Welcome to the Bikes wiki!
 |---------------|---------------------|------------------------|--------------:|  
 | [Capital](https://www.capitalbikeshare.com/trip-history-data) | Washington, D.C. | 2010/10-2019/04 |  ? 14691090 |
 | [Hubway](https://s3.amazonaws.com/hubway-data/index.html)   | Boston      | 2011/07-2016/06 | 3930659 | 
-| [Divvy](https://www.divvybikes.com/system-data)        | Chicago          | 2013/01-2016/06 | 7867601 |
+| [Divvy](https://www.divvybikes.com/system-data)        | Chicago          | 2013/01-2018/12 | ? 7867601 |
 | [Citi Bike](https://www.citibikenyc.com/system-data)   | New York         | 2013/07-2019/04 | ? 33319019 |
 | [BABS](http://www.bayareabikeshare.com/open-data)      | San Francisco    | 2013/08-2016/08 | 983648  | 
 | [Healthy Ride](https://healthyridepgh.com/data/)       | Pittsburgh       | 2015/07-2016/09 | 118422  |
